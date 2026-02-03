@@ -1,0 +1,18 @@
+<nav #navbar class="navbar  navbar-expand-lg sticky-top p-4">
+  <div class="container">
+    <a class="navbar-brand" routerLink="/home">Start Framework</a>
+
+    <button (click)="changePadding()" #toggler class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarNavAltMarkup">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav ms-auto">
+        <a #ref (click)="linksDesign('about')" [class.linksDesign]="activeLink === 'about'"  class="nav-link " routerLink="/about" >about</a>
+        <a #ref (click)="linksDesign('portfolio')" [class.linksDesign]="activeLink === 'portfolio'"   class="nav-link" routerLink="/Portfolio" >portfolio</a>
+        <a #ref (click)="linksDesign('contact')" [class.linksDesign]="activeLink === 'contact'"   class="nav-link" routerLink="/contact" >contact</a>
+      </div>
+    </div>
+  </div>
+</nav>

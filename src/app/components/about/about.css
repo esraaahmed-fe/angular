@@ -1,0 +1,11 @@
+.about{
+  background-color: #1ABC9C;
+  height: 100vh;
+}
+.line{
+  display: inline-block;
+  height: 4px;
+  width: 80px;
+background-color: white;
+margin:0 10px;
+}

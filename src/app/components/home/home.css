@@ -1,0 +1,35 @@
+.home{
+  background-color: #1ABC9C;
+
+}
+.line{
+  display: inline-block;
+  height: 4px;
+  width: 80px;
+background-color: white;
+margin:0 10px;
+}
+.home-texts h2{
+  font-family:'Noto Sans' ;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 38px;
+}
+.home-texts p{
+
+  font-family:system-ui  ;
+  font-weight: 400;
+
+
+}
+@media (max-width: 576px) {
+.home-image img{
+  width: 50% !important;
+}
+}
+@media (max-width: 992px) {
+.home-image img{
+  width: 50% !important;
+}
+}

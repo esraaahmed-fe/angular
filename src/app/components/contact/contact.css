@@ -1,0 +1,49 @@
+.text-title h2{
+font-size: 40px;
+ color: #2C3E50;
+font-weight: 700;
+}
+.text-title{
+  margin-top: 40px;
+}
+.lines-decor .line{
+ background-color: #2C3E50;
+         height: 4px;
+    width: 80px;
+    font-size: 16px;
+    font-weight: 400px;
+}
+.lines-decor i{
+    font-size: 1rem;
+}
+input {
+  background: linear-gradient(to bottom, transparent 80%, rgba(114, 114, 114, 0.1));
+  border: none;
+  border-bottom: 3px  ;
+  outline: none;
+  padding: 12px 5px;
+  width: 100%;
+  border-radius: 4px;
+}
+button{
+         background-color: #1ABC9C;
+         outline: none;
+         border: none;
+border-radius: 7px;
+padding: 8px;
+}
+.input-group label{
+     left: 5px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: gray;
+  font-size: 14px;
+  transition: 0.7s ease;
+  opacity: 0;
+}
+.input-group input:not(:placeholder-shown) + label {
+  top: -8px;
+  font-size: 14px;
+  color: #1ABC9C;
+  opacity: 1;
+}

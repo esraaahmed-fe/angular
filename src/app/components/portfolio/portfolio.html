@@ -1,0 +1,37 @@
+<div class="portfolio ">
+  <div class="container ">
+    <div class="portfolio-textes text-center p-4  ">
+    <h1>portfolio component</h1>
+      <span class="line "></span>
+<i class="fa-solid fa-star  "></i>
+<span class="line"></span>
+    </div>
+<div class="row g-3" >
+  @for(item of items;track item.id ){
+  <div class="col">
+  <div  class="card" (click)="showModel(item.image)">
+<img [src]="item.image" alt="" >
+  <div class="overlay d-flex justify-content-center align-items-center">
+<i class="fa-solid fa-plus text-white"></i>
+  </div>
+  </div>
+  </div>
+}
+
+</div>
+
+@if(flag){
+  <div class="outerContainer d-flex justify-content-center align-items-center " (click)="hideModel($event)">
+<div class="innerContainer d-flex justify-content-center align-items-center ">
+<img [src]="selectedImage" class="w-75 d-block " alt="" />
+</div>
+</div>
+}
+
+
+
+
+
+
+  </div>
+</div>
