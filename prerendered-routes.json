@@ -1,0 +1,9 @@
+{
+  "routes": {
+    "/": {},
+    "/Portfolio": {},
+    "/about": {},
+    "/contact": {},
+    "/home": {}
+  }
+}
